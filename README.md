@@ -43,3 +43,7 @@ to the English text, marked with `lang="en"`. App names, logos and descriptions 
 
 Cloudflare Workers static assets, connected to this repo. `wrangler.jsonc` runs
 `node scripts/build.mjs` and serves only `dist/`; deploy command is `npx wrangler deploy`.
+
+## License
+
+Code is MIT; original data and translations are CC BY 4.0; third-party app names and logos are not covered. See [LICENSING.md](LICENSING.md) and [CONTRIBUTING.md](CONTRIBUTING.md).

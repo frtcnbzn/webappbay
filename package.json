@@ -10,5 +10,10 @@
     "icons": "node scripts/make-icons.mjs",
     "dev": "node scripts/dev.mjs"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": "github:frtcnbzn/webappbay",
+  "homepage": "https://webappbay.com"
 }

@@ -184,26 +184,37 @@
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && langDetails && langDetails.open) { langDetails.open = false; langDetails.querySelector("summary").focus(); }
   });
+  // Auto language: the first visit to an English page goes to the visitor's browser language if the
+  // site has it; unsupported or undetectable languages stay on English. An explicit choice in the
+  // language menu (stored, English included) always wins. Pages in other languages are never redirected,
+  // so shared links and crawlers (which report en) see exactly the URL they asked for.
+  function detect() {
+    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    var supported = Object.keys(cfg.suggest);
+    for (var i = 0; i < prefs.length; i++) {
+      var base = String(prefs[i] || "").toLowerCase().split("-")[0];
+      if (supported.indexOf(base) >= 0) return base;
+    }
+    return "en";
+  }
   function pageFor(code) { var a = $('a[data-lang="' + code + '"]'); return a ? a.getAttribute("href") : null; }
   var pref = store.get("wab-lang");
-  if (pref && pref !== cfg.lang && cfg.lang === "en" && pageFor(pref)) {
-    // Only an explicit earlier choice redirects; first visits (and crawlers) always get what the URL says.
-    location.replace(pageFor(pref) + location.search + location.hash);
+  var target = pref || detect();
+  var guard = false;
+  try { guard = sessionStorage.getItem("wab-redirected") === "1"; } catch (e) {}
+  if (cfg.lang === "en" && target !== "en" && pageFor(target) && !guard) {
+    try { sessionStorage.setItem("wab-redirected", "1"); } catch (e) {}
+    location.replace(pageFor(target) + location.search + location.hash);
     return;
   }
-  if (!pref && !store.get("wab-lang-dismissed")) {
-    var supported = Object.keys(cfg.suggest), want = null;
-    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
-    for (var i = 0; i < prefs.length && !want; i++) {
-      var base = String(prefs[i]).toLowerCase().split("-")[0];
-      if (supported.indexOf(base) >= 0) want = base;
-    }
-    var banner = $("#lang-banner");
-    if (want && want !== cfg.lang && pageFor(want) && banner) {
-      var s = cfg.suggest[want];
-      $("#lang-banner-text").textContent = s.t;
-      var go = $("#lang-banner-go"); go.textContent = s.b; go.href = pageFor(want); go.hreflang = want; go.dataset.lang = want;
-      var x = $("#lang-banner-x"); x.textContent = s.x;
+  // Landed on a non-English page that does not match the browser language: offer, do not force.
+  if (!pref && cfg.lang !== "en" && !store.get("wab-lang-dismissed")) {
+    var want = detect(), banner = $("#lang-banner");
+    if (want !== cfg.lang && pageFor(want) && banner) {
+      var sg = cfg.suggest[want];
+      $("#lang-banner-text").textContent = sg.t;
+      var go = $("#lang-banner-go"); go.textContent = sg.b; go.href = pageFor(want); go.hreflang = want; go.dataset.lang = want;
+      var x = $("#lang-banner-x"); x.textContent = sg.x;
       x.addEventListener("click", function () { store.set("wab-lang-dismissed", "1"); banner.hidden = true; });
       banner.hidden = false;
     }

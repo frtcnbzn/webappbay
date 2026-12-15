@@ -73,5 +73,6 @@
   "cat_utilities": "Utilities",
   "cat_lifestyle": "Lifestyle",
   "cat_education": "Education",
-  "about_source": "Description from the app’s own site"
+  "about_source": "Description from the app’s own site",
+  "footer_owners": "Owners: removal requests"
 }

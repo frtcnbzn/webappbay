@@ -280,5 +280,561 @@
       "tr": "Kısa, oyun tadında derslerle dil öğrenin."
     },
     "manifestId": "https://www.duolingo.com/?utm_source=pwa_launch"
+  },
+  {
+    "id": "chess-com",
+    "category": "games",
+    "name": "Chess.com",
+    "url": "https://www.chess.com/",
+    "manifest": "https://www.chess.com/manifest.json",
+    "desc": {
+      "en": "Play chess online against people and bots, solve puzzles and learn.",
+      "tr": "Çevrimiçi satranç oynayın: insanlara ve botlara karşı oynayın, bulmacalar çözün, öğrenin."
+    },
+    "manifestId": "https://www.chess.com/"
+  },
+  {
+    "id": "crazygames",
+    "category": "games",
+    "name": "CrazyGames",
+    "url": "https://www.crazygames.com/",
+    "manifest": "https://www.crazygames.com/manifest",
+    "desc": {
+      "en": "Thousands of free browser games, from action to puzzles.",
+      "tr": "Aksiyondan bulmacaya binlerce ücretsiz tarayıcı oyunu."
+    }
+  },
+  {
+    "id": "poki",
+    "category": "games",
+    "name": "Poki",
+    "url": "https://poki.com/",
+    "manifest": "https://poki.com/manifest.json",
+    "desc": {
+      "en": "Free online games you can play instantly, no download.",
+      "tr": "İndirmeden anında oynayabileceğiniz ücretsiz çevrimiçi oyunlar."
+    },
+    "manifestId": "https://poki.com/?utm_source=web_app_manifest"
+  },
+  {
+    "id": "krunker",
+    "category": "games",
+    "name": "Krunker",
+    "url": "https://krunker.io/",
+    "manifest": "https://krunker.io/manifest.json",
+    "desc": {
+      "en": "Fast-paced multiplayer first-person shooter in the browser.",
+      "tr": "Tarayıcıda oynanan hızlı tempolu çok oyunculu birinci şahıs nişancı oyunu."
+    },
+    "manifestId": "https://krunker.io/?pwa"
+  },
+  {
+    "id": "shell-shockers",
+    "category": "games",
+    "name": "Shell Shockers",
+    "url": "https://shellshock.io/",
+    "manifest": "https://shellshock.io/manifest.json",
+    "desc": {
+      "en": "Egg-themed multiplayer shooter with quick online matches.",
+      "tr": "Yumurta temalı, hızlı çevrimiçi maçlı çok oyunculu nişancı oyunu."
+    }
+  },
+  {
+    "id": "smash-karts",
+    "category": "games",
+    "name": "Smash Karts",
+    "url": "https://smashkarts.io/",
+    "manifest": "https://smashkarts.io/manifest.json",
+    "desc": {
+      "en": "Multiplayer kart racing with weapons and power-ups.",
+      "tr": "Silahlar ve güçlendirmelerle çok oyunculu go-kart yarışı."
+    },
+    "manifestId": "https://smashkarts.io/"
+  },
+  {
+    "id": "kart-bros",
+    "category": "games",
+    "name": "Kart Bros",
+    "url": "https://kartbros.io/",
+    "manifest": "https://kartbros.io/manifest.json",
+    "desc": {
+      "en": "Online kart racing with friends, directly in the browser.",
+      "tr": "Arkadaşlarınızla tarayıcıda çevrimiçi go-kart yarışı."
+    }
+  },
+  {
+    "id": "bloxd",
+    "category": "games",
+    "name": "Bloxd.io",
+    "url": "https://bloxd.io/",
+    "manifest": "https://bloxd.io/manifest.json",
+    "desc": {
+      "en": "Block-building sandbox and mini-games with other players.",
+      "tr": "Diğer oyuncularla blok inşa etme ve mini oyunlar sunan kum havuzu oyunu."
+    }
+  },
+  {
+    "id": "sudoku-com",
+    "category": "games",
+    "name": "Sudoku.com",
+    "url": "https://sudoku.com/",
+    "manifest": "https://sudoku.com/manifest.json",
+    "desc": {
+      "en": "Classic Sudoku puzzles at every difficulty level.",
+      "tr": "Her zorluk seviyesinde klasik Sudoku bulmacaları."
+    },
+    "manifestId": "https://sudoku.com/"
+  },
+  {
+    "id": "freecell",
+    "category": "games",
+    "name": "FreeCell",
+    "url": "https://freecell.com/",
+    "manifest": "https://freecell.com/manifest.json",
+    "desc": {
+      "en": "Play FreeCell solitaire online for free.",
+      "tr": "FreeCell solitaire'i çevrimiçi ve ücretsiz oynayın."
+    },
+    "manifestId": "https://freecell.com/"
+  },
+  {
+    "id": "globle",
+    "category": "games",
+    "name": "Globle",
+    "url": "https://globle-game.com/",
+    "manifest": "https://globle-game.com/site.webmanifest",
+    "desc": {
+      "en": "Daily geography game: guess the mystery country using distance hints.",
+      "tr": "Günlük coğrafya oyunu: mesafe ipuçlarıyla gizli ülkeyi tahmin edin."
+    },
+    "manifestId": "https://globle-game.com/"
+  },
+  {
+    "id": "worldle",
+    "category": "games",
+    "name": "Worldle",
+    "url": "https://worldle.teuteuf.fr/",
+    "manifest": "https://worldle.teuteuf.fr/manifest.json",
+    "desc": {
+      "en": "Guess the country from its silhouette in six tries.",
+      "tr": "Siluetinden ülkeyi altı denemede tahmin edin."
+    },
+    "manifestId": "https://worldle.teuteuf.fr/?utm_source=pwa"
+  },
+  {
+    "id": "geoguessr",
+    "category": "games",
+    "name": "GeoGuessr",
+    "url": "https://www.geoguessr.com/",
+    "manifest": "https://www.geoguessr.com/manifest.json",
+    "desc": {
+      "en": "Drop into a random place on Earth and guess where you are.",
+      "tr": "Dünyanın rastgele bir yerine bırakılın ve nerede olduğunuzu tahmin edin."
+    },
+    "manifestId": "https://www.geoguessr.com/"
+  },
+  {
+    "id": "monkeytype",
+    "category": "games",
+    "name": "Monkeytype",
+    "url": "https://monkeytype.com/",
+    "manifest": "https://monkeytype.com/manifest.json",
+    "desc": {
+      "en": "Minimalist, customisable typing test to measure and improve speed.",
+      "tr": "Hızınızı ölçüp geliştirmek için sade ve özelleştirilebilir yazma testi."
+    },
+    "manifestId": "https://monkeytype.com/"
+  },
+  {
+    "id": "jspaint",
+    "category": "design",
+    "name": "JS Paint",
+    "url": "https://jspaint.app/",
+    "manifest": "https://jspaint.app/manifest.webmanifest",
+    "desc": {
+      "en": "A faithful web recreation of classic MS Paint.",
+      "tr": "Klasik MS Paint'in sadık bir web uyarlaması."
+    },
+    "manifestId": "https://jspaint.app/"
+  },
+  {
+    "id": "adobe-express",
+    "category": "design",
+    "name": "Adobe Express",
+    "url": "https://new.express.adobe.com/",
+    "manifest": "https://new.express.adobe.com/static/assets/manifest.json",
+    "desc": {
+      "en": "Create social posts, flyers and videos from templates.",
+      "tr": "Şablonlarla sosyal medya gönderileri, afişler ve videolar oluşturun."
+    }
+  },
+  {
+    "id": "befunky",
+    "category": "design",
+    "name": "BeFunky",
+    "url": "https://www.befunky.com/",
+    "manifest": "https://www.befunky.com/manifest.json",
+    "desc": {
+      "en": "Photo editor, collage maker and graphic designer in one.",
+      "tr": "Fotoğraf düzenleyici, kolaj oluşturucu ve grafik tasarım aracı bir arada."
+    }
+  },
+  {
+    "id": "kapwing",
+    "category": "design",
+    "name": "Kapwing",
+    "url": "https://www.kapwing.com/",
+    "manifest": "https://www.kapwing.com/manifest.webmanifest",
+    "desc": {
+      "en": "Online video, image and audio editor with collaboration.",
+      "tr": "Ortak çalışma destekli çevrimiçi video, görsel ve ses düzenleyici."
+    },
+    "manifestId": "https://www.kapwing.com/"
+  },
+  {
+    "id": "tinkercad",
+    "category": "design",
+    "name": "Tinkercad",
+    "url": "https://www.tinkercad.com/",
+    "manifest": "https://www.tinkercad.com/manifest.json",
+    "desc": {
+      "en": "Easy 3D design, electronics simulation and code blocks.",
+      "tr": "Kolay 3B tasarım, elektronik benzetimi ve kod blokları."
+    },
+    "manifestId": "https://www.tinkercad.com/?source=pwa"
+  },
+  {
+    "id": "clickup",
+    "category": "productivity",
+    "name": "ClickUp",
+    "url": "https://app.clickup.com/",
+    "manifest": "https://app.clickup.com/assets/favicons/manifest.json",
+    "desc": {
+      "en": "Project management, docs and goals in one workspace.",
+      "tr": "Tek çalışma alanında proje yönetimi, belgeler ve hedefler."
+    },
+    "manifestId": "https://app.clickup.com/"
+  },
+  {
+    "id": "coda",
+    "category": "productivity",
+    "name": "Coda",
+    "url": "https://coda.io/",
+    "manifest": "https://coda.io/manifest.json",
+    "desc": {
+      "en": "Docs that work like apps, with tables and automations.",
+      "tr": "Tablolar ve otomasyonlarla uygulama gibi çalışan belgeler."
+    },
+    "manifestId": "https://coda.io/docs"
+  },
+  {
+    "id": "linear",
+    "category": "productivity",
+    "name": "Linear",
+    "url": "https://linear.app/",
+    "manifest": "https://linear.app/static/pwa.webmanifest?v=4",
+    "desc": {
+      "en": "Issue tracking and project planning for product teams.",
+      "tr": "Ürün ekipleri için hata takibi ve proje planlama."
+    },
+    "manifestId": "https://linear.app/login"
+  },
+  {
+    "id": "simplenote",
+    "category": "productivity",
+    "name": "Simplenote",
+    "url": "https://app.simplenote.com/",
+    "manifest": "https://app.simplenote.com/manifest.json",
+    "desc": {
+      "en": "Light, fast note-taking that syncs everywhere.",
+      "tr": "Her yerde eşitlenen hafif ve hızlı not alma."
+    },
+    "manifestId": "https://app.simplenote.com/"
+  },
+  {
+    "id": "roam",
+    "category": "productivity",
+    "name": "Roam Research",
+    "url": "https://roamresearch.com/",
+    "manifest": "https://roamresearch.com/manifest.webmanifest",
+    "desc": {
+      "en": "Networked notes with bidirectional links for building a knowledge base.",
+      "tr": "Çift yönlü bağlantılarla bilgi tabanı kuran ağ yapılı notlar."
+    },
+    "manifestId": "https://roamresearch.com/"
+  },
+  {
+    "id": "microsoft-todo",
+    "category": "productivity",
+    "name": "Microsoft To Do",
+    "url": "https://to-do.office.com/tasks/",
+    "manifest": "https://to-do.office.com/tasks/manifest.json",
+    "desc": {
+      "en": "Plan your day with lists, reminders and due dates.",
+      "tr": "Listeler, hatırlatıcılar ve son tarihlerle gününüzü planlayın."
+    },
+    "manifestId": "https://to-do.office.com/tasks/"
+  },
+  {
+    "id": "cal-com",
+    "category": "productivity",
+    "name": "Cal.com",
+    "url": "https://app.cal.com/",
+    "manifest": "https://app.cal.com/site.webmanifest",
+    "desc": {
+      "en": "Open-source scheduling: share links and let people book time.",
+      "tr": "Açık kaynaklı randevu planlama: bağlantı paylaşın, insanlar zaman ayırsın."
+    },
+    "manifestId": "https://app.cal.com/"
+  },
+  {
+    "id": "microsoft-whiteboard",
+    "category": "productivity",
+    "name": "Microsoft Whiteboard",
+    "url": "https://whiteboard.cloud.microsoft/",
+    "manifest": "https://whiteboard.cloud.microsoft/resources/manifest.json",
+    "desc": {
+      "en": "Freeform digital canvas for sketching and teamwork.",
+      "tr": "Çizim ve ekip çalışması için serbest dijital tuval."
+    },
+    "manifestId": "https://whiteboard.cloud.microsoft/"
+  },
+  {
+    "id": "pitch",
+    "category": "productivity",
+    "name": "Pitch",
+    "url": "https://app.pitch.com/",
+    "manifest": "https://app.pitch.com/manifest.json",
+    "desc": {
+      "en": "Collaborative presentation software with polished templates.",
+      "tr": "Şık şablonlarla ortak çalışmalı sunum yazılımı."
+    },
+    "manifestId": "https://app.pitch.com/"
+  },
+  {
+    "id": "github",
+    "category": "developer",
+    "name": "GitHub",
+    "url": "https://github.com/",
+    "manifest": "https://github.com/manifest.json",
+    "desc": {
+      "en": "Host code, review pull requests and collaborate on software.",
+      "tr": "Kod barındırın, çekme isteklerini inceleyin, yazılım üzerinde iş birliği yapın."
+    },
+    "manifestId": "https://github.com/"
+  },
+  {
+    "id": "replit",
+    "category": "developer",
+    "name": "Replit",
+    "url": "https://replit.com/",
+    "manifest": "https://replit.com/public/manifest.json",
+    "desc": {
+      "en": "Write, run and deploy code in the browser in many languages.",
+      "tr": "Birçok dilde tarayıcıda kod yazın, çalıştırın ve yayınlayın."
+    },
+    "manifestId": "https://replit.com/~"
+  },
+  {
+    "id": "devdocs",
+    "category": "developer",
+    "name": "DevDocs",
+    "url": "https://devdocs.io/",
+    "manifest": "https://devdocs.io/manifest.json",
+    "desc": {
+      "en": "Fast, offline-capable API documentation in one searchable place.",
+      "tr": "Tek yerde aranabilir, hızlı ve çevrimdışı çalışabilen API belgeleri."
+    },
+    "manifestId": "https://devdocs.io/"
+  },
+  {
+    "id": "carbon",
+    "category": "developer",
+    "name": "Carbon",
+    "url": "https://carbon.now.sh/",
+    "manifest": "https://carbon.now.sh/manifest.json",
+    "desc": {
+      "en": "Turn source code into beautiful shareable images.",
+      "tr": "Kaynak kodu paylaşılabilir güzel görsellere dönüştürün."
+    },
+    "manifestId": "https://carbon.now.sh/"
+  },
+  {
+    "id": "mermaid-live",
+    "category": "developer",
+    "name": "Mermaid Live Editor",
+    "url": "https://mermaid.live/",
+    "manifest": "https://mermaid.live/manifest.json",
+    "desc": {
+      "en": "Write Mermaid text and see diagrams render live.",
+      "tr": "Mermaid metni yazın, diyagramların canlı oluşmasını izleyin."
+    },
+    "manifestId": "https://mermaid.live/edit"
+  },
+  {
+    "id": "kaggle",
+    "category": "developer",
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com/",
+    "manifest": "https://www.kaggle.com/static/json/manifest.json",
+    "desc": {
+      "en": "Data science competitions, datasets and notebooks.",
+      "tr": "Veri bilimi yarışmaları, veri kümeleri ve defterler."
+    },
+    "manifestId": "https://www.kaggle.com/?utm_source=homescreen"
+  },
+  {
+    "id": "cinny",
+    "category": "social",
+    "name": "Cinny",
+    "url": "https://app.cinny.in/",
+    "manifest": "https://app.cinny.in/manifest.json",
+    "desc": {
+      "en": "Simple, clean Matrix client focused on a friendly chat experience.",
+      "tr": "Keyifli bir sohbet deneyimine odaklanan sade Matrix istemcisi."
+    },
+    "manifestId": "https://app.cinny.in/"
+  },
+  {
+    "id": "whatsapp-web",
+    "category": "social",
+    "name": "WhatsApp Web",
+    "url": "https://web.whatsapp.com/",
+    "manifest": "https://web.whatsapp.com/data/manifest.json",
+    "desc": {
+      "en": "Send and receive WhatsApp messages from your computer.",
+      "tr": "WhatsApp mesajlarını bilgisayarınızdan gönderin ve alın."
+    },
+    "manifestId": "https://web.whatsapp.com/"
+  },
+  {
+    "id": "audiomack",
+    "category": "media",
+    "name": "Audiomack",
+    "url": "https://audiomack.com/",
+    "manifest": "https://audiomack.com/manifest.json",
+    "desc": {
+      "en": "Stream and discover new music, mixtapes and podcasts.",
+      "tr": "Yeni müzik, mixtape ve podcast'leri keşfedin ve dinleyin."
+    }
+  },
+  {
+    "id": "castbox",
+    "category": "media",
+    "name": "Castbox",
+    "url": "https://castbox.fm/",
+    "manifest": "https://castbox.fm/api/pwa/manifest.json",
+    "desc": {
+      "en": "Podcast player and audiobooks with personalised recommendations.",
+      "tr": "Kişiselleştirilmiş önerilerle podcast oynatıcı ve sesli kitaplar."
+    },
+    "manifestId": "https://castbox.fm/home?pwa=1"
+  },
+  {
+    "id": "pocket-casts",
+    "category": "media",
+    "name": "Pocket Casts",
+    "url": "https://pocketcasts.com/play",
+    "manifest": "https://pocketcasts.com/manifest.webmanifest",
+    "desc": {
+      "en": "Podcast player with a clean web app and sync.",
+      "tr": "Temiz bir web uygulaması ve eşitleme sunan podcast oynatıcı."
+    }
+  },
+  {
+    "id": "apple-podcasts",
+    "category": "media",
+    "name": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/",
+    "manifest": "https://podcasts.apple.com/manifest.json",
+    "desc": {
+      "en": "Browse and listen to shows from Apple's podcast directory.",
+      "tr": "Apple'ın podcast dizinindeki programlara göz atın ve dinleyin."
+    },
+    "manifestId": "https://podcasts.apple.com/"
+  },
+  {
+    "id": "disney-plus",
+    "category": "media",
+    "name": "Disney+",
+    "url": "https://www.disneyplus.com/",
+    "manifest": "https://www.disneyplus.com/manifest.json",
+    "desc": {
+      "en": "Stream movies and series from Disney, Pixar, Marvel and more.",
+      "tr": "Disney, Pixar, Marvel ve daha fazlasından film ve dizi izleyin."
+    },
+    "manifestId": "https://www.disneyplus.com/"
+  },
+  {
+    "id": "beepbox",
+    "category": "media",
+    "name": "BeepBox",
+    "url": "https://www.beepbox.co/",
+    "manifest": "https://www.beepbox.co/manifest.webmanifest",
+    "desc": {
+      "en": "Compose chiptune-style songs and share them with a link.",
+      "tr": "Chiptune tarzı şarkılar besteleyin ve bağlantıyla paylaşın."
+    },
+    "manifestId": "https://www.beepbox.co/"
+  },
+  {
+    "id": "windy",
+    "category": "utilities",
+    "name": "Windy",
+    "url": "https://www.windy.com/",
+    "manifest": "https://www.windy.com/v/52.0.1.ind.a4fd/manifest.json",
+    "desc": {
+      "en": "Animated wind, rain and weather maps with detailed forecasts.",
+      "tr": "Ayrıntılı tahminlerle hareketli rüzgâr, yağmur ve hava durumu haritaları."
+    },
+    "manifestId": "https://www.windy.com/?source=pwa"
+  },
+  {
+    "id": "weather-underground",
+    "category": "utilities",
+    "name": "Weather Underground",
+    "url": "https://www.wunderground.com/",
+    "manifest": "https://www.wunderground.com/manifest.webmanifest",
+    "desc": {
+      "en": "Hyperlocal forecasts from a network of personal weather stations.",
+      "tr": "Kişisel hava istasyonu ağından çok yerel tahminler."
+    },
+    "manifestId": "https://www.wunderground.com/"
+  },
+  {
+    "id": "komoot",
+    "category": "lifestyle",
+    "name": "komoot",
+    "url": "https://www.komoot.com/",
+    "manifest": "https://www.komoot.com/manifest.json",
+    "desc": {
+      "en": "Plan hiking and cycling routes and discover trails.",
+      "tr": "Yürüyüş ve bisiklet rotaları planlayın, parkurlar keşfedin."
+    },
+    "manifestId": "https://www.komoot.com/"
+  },
+  {
+    "id": "busuu",
+    "category": "education",
+    "name": "Busuu",
+    "url": "https://www.busuu.com/",
+    "manifest": "https://www.busuu.com/manifest.json",
+    "desc": {
+      "en": "Learn a language with lessons and feedback from native speakers.",
+      "tr": "Yerli konuşmacılardan dersler ve geri bildirimle dil öğrenin."
+    },
+    "manifestId": "https://www.busuu.com/"
+  },
+  {
+    "id": "freecodecamp",
+    "category": "education",
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/",
+    "manifest": "https://www.freecodecamp.org/manifest.webmanifest",
+    "desc": {
+      "en": "Learn to code for free with interactive courses and projects.",
+      "tr": "Etkileşimli kurslar ve projelerle ücretsiz kodlamayı öğrenin."
+    },
+    "manifestId": "https://www.freecodecamp.org/"
   }
 ]

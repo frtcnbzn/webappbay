@@ -9,6 +9,16 @@
     "origin": "https://play2048.co",
     "icon": "/icons/apps/2048.png"
   },
+  "adobe-express": {
+    "name": "Adobe Express",
+    "description": "The quick and easy create-anything app. Quickly make stunning social posts, images, videos, flyers and more. VIDEO MADE EASY Get started with customizable video templates and combine video clips, photos and music. Animate elements and add sound effects to make videos that stand out. Easily create st",
+    "themeColor": "#5c5ce0",
+    "backgroundColor": "#ededed",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://new.express.adobe.com",
+    "icon": "/icons/apps/adobe-express.png"
+  },
   "affine": {
     "name": "AFFiNE: There can be more than Notion and Miro.",
     "description": "AFFiNE is a workspace with fully merged docs, whiteboards and databases. Get more things done, your creativity isn’t monotone.",
@@ -38,6 +48,166 @@
     "lang": "",
     "origin": "https://music.apple.com",
     "icon": "/icons/apps/apple-music.png"
+  },
+  "apple-podcasts": {
+    "name": "Apple Podcasts",
+    "description": "Browse your favorite podcast shows, genres, and hosts on Apple Podcasts. Download and listen from any Apple device or stream online.",
+    "themeColor": "",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://podcasts.apple.com",
+    "icon": "/icons/apps/apple-podcasts.png"
+  },
+  "audiomack": {
+    "name": "Audiomack",
+    "description": "Audiomack is the place for artists to effortlessly share their music and for fans to discover and download free songs and albums.",
+    "themeColor": "#0d0d0d",
+    "backgroundColor": "#0d0d0d",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://audiomack.com",
+    "icon": "/icons/apps/audiomack.png"
+  },
+  "beepbox": {
+    "name": "BeepBox",
+    "description": "BeepBox is a tool for sketching and sharing instrumental melodies.",
+    "themeColor": "#444",
+    "backgroundColor": "#000",
+    "display": "browser",
+    "lang": "",
+    "origin": "https://www.beepbox.co",
+    "icon": "/icons/apps/beepbox.png"
+  },
+  "befunky": {
+    "name": "BeFunky",
+    "description": "BeFunky has everything you need to easily edit photos, create graphic designs, and make photo collages.",
+    "themeColor": "#f8f8f8",
+    "backgroundColor": "#f8f8f8",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.befunky.com",
+    "icon": "/icons/apps/befunky.png"
+  },
+  "bloxd": {
+    "name": "bloxd.io",
+    "description": "Play free online games like bedwars, skywars. Build, pvp, and explore in block worlds. No downloads, no login!",
+    "themeColor": "#1d2540",
+    "backgroundColor": "#1d2540",
+    "display": "standalone",
+    "lang": "en",
+    "origin": "https://bloxd.io",
+    "icon": "/icons/apps/bloxd.png"
+  },
+  "busuu": {
+    "name": "Busuu",
+    "description": "Study a new language online with Busuu",
+    "themeColor": "",
+    "backgroundColor": "#116eee",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.busuu.com",
+    "icon": "/icons/apps/busuu.png"
+  },
+  "cal-com": {
+    "name": "Cal.com",
+    "description": "Scheduling infrastructure for absolutely everyone.",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://app.cal.com",
+    "icon": "/icons/apps/cal-com.png"
+  },
+  "carbon": {
+    "name": "Carbon",
+    "description": "Carbon is the easiest way to create and share beautiful images of your source code.",
+    "themeColor": "#121212",
+    "backgroundColor": "#121212",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://carbon.now.sh",
+    "icon": "/icons/apps/carbon.png"
+  },
+  "castbox": {
+    "name": "Castbox",
+    "description": "Millions of podcasts for all topics. Listen to the best free podcast on Android, Apple iOS, Amazon Alexa, Google Home, Carplay, Android Auto, PC. Create your own. Free to make and play.",
+    "themeColor": "#343434",
+    "backgroundColor": "#f55b23",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://castbox.fm",
+    "icon": "/icons/apps/castbox.png"
+  },
+  "chess-com": {
+    "name": "Chess - Play & Learn",
+    "description": "Play chess online for free on Chess.com with over 300 million members from around the world. Have fun playing with friends or challenging the computer!",
+    "themeColor": "#312e2b",
+    "backgroundColor": "#312e2b",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.chess.com",
+    "icon": "/icons/apps/chess-com.png"
+  },
+  "cinny": {
+    "name": "Cinny",
+    "description": "Yet another matrix client",
+    "themeColor": "#fff",
+    "backgroundColor": "#fff",
+    "display": "standalone",
+    "lang": "en-US",
+    "origin": "https://app.cinny.in",
+    "icon": "/icons/apps/cinny.png"
+  },
+  "clickup": {
+    "name": "ClickUp",
+    "description": "ClickUp is the highest-rated and fastest growing Productivity Platform.",
+    "themeColor": "",
+    "backgroundColor": "#fafafa",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://app.clickup.com",
+    "icon": "/icons/apps/clickup.png"
+  },
+  "coda": {
+    "name": "Coda",
+    "description": "Coda is the all-in-one doc that brings words, data, and teams together.",
+    "themeColor": "#fbf7f5",
+    "backgroundColor": "#ffffff",
+    "display": "browser",
+    "lang": "",
+    "origin": "https://coda.io",
+    "icon": "/icons/apps/coda.png"
+  },
+  "crazygames": {
+    "name": "Crazy Games",
+    "description": "Play free online games at CrazyGames, the best place to play high-quality browser games. We add new games every day. Have fun!",
+    "themeColor": "#3c1e6e",
+    "backgroundColor": "#0c0d14",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.crazygames.com",
+    "icon": "/icons/apps/crazygames.png"
+  },
+  "devdocs": {
+    "name": "DevDocs",
+    "description": "API Documentation Browser",
+    "themeColor": "",
+    "backgroundColor": "#eeeeee",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://devdocs.io",
+    "icon": "/icons/apps/devdocs.png"
+  },
+  "disney-plus": {
+    "name": "Disney+",
+    "description": "Access your favorite entertainment with Disney+. Disney+ is the streaming home for Disney, Hulu, ESPN, Pixar, Marvel, Star Wars, Nat Geo, and so much more.",
+    "themeColor": "#000000",
+    "backgroundColor": "#ffffff",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://www.disneyplus.com",
+    "icon": "/icons/apps/disney-plus.png"
   },
   "drawio": {
     "name": "draw.io",
@@ -79,6 +249,56 @@
     "origin": "https://excalidraw.com",
     "icon": "/icons/apps/excalidraw.png"
   },
+  "freecell": {
+    "name": "FreeCell — Play FreeCell Solitaire Online",
+    "description": "Play classic FreeCell solitaire free in your browser. No download, no sign-up — 52 cards, 4 free cells, undo and hints included.",
+    "themeColor": "#0f5c36",
+    "backgroundColor": "#f2f5fa",
+    "display": "standalone",
+    "lang": "en",
+    "origin": "https://freecell.com",
+    "icon": "/icons/apps/freecell.png"
+  },
+  "freecodecamp": {
+    "name": "freeCodeCamp",
+    "description": "Learn to Code for Free",
+    "themeColor": "#0a0a23",
+    "backgroundColor": "#fff",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://www.freecodecamp.org",
+    "icon": "/icons/apps/freecodecamp.png"
+  },
+  "geoguessr": {
+    "name": "GeoGuessr - Let's explore the world!",
+    "description": "GeoGuessr is a geography game which takes you on a journey around the world and challenges your ability to recognize your surroundings.",
+    "themeColor": "",
+    "backgroundColor": "",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://www.geoguessr.com",
+    "icon": "/icons/apps/geoguessr.png"
+  },
+  "github": {
+    "name": "GitHub",
+    "description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+    "themeColor": "",
+    "backgroundColor": "",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://github.com",
+    "icon": "/icons/apps/github.png"
+  },
+  "globle": {
+    "name": "Globle",
+    "description": "Use your geography knowledge to figure out the mystery country in as few guesses as possible!",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "fullscreen",
+    "lang": "",
+    "origin": "https://globle-game.com",
+    "icon": "/icons/apps/globle.png"
+  },
   "hoppscotch": {
     "name": "Hoppscotch",
     "description": "Open source API development ecosystem",
@@ -109,6 +329,76 @@
     "origin": "https://jsoncrack.com",
     "icon": "/icons/apps/json-crack.png"
   },
+  "jspaint": {
+    "name": "JS Paint",
+    "description": "An MS Paint remake.",
+    "themeColor": "#000080",
+    "backgroundColor": "#7b7b7b",
+    "display": "standalone",
+    "lang": "en-US",
+    "origin": "https://jspaint.app",
+    "icon": "/icons/apps/jspaint.png"
+  },
+  "kaggle": {
+    "name": "Kaggle: Your Home for Data Science",
+    "description": "Discover what actually works in AI. Join millions of builders, researchers, and labs evaluating agents, models, and frontier technology through crowdsourced benchmarks, competitions, and hackathons.",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.kaggle.com",
+    "icon": "/icons/apps/kaggle.png"
+  },
+  "kapwing": {
+    "name": "Kapwing",
+    "description": "Content creation made easy, accessible, and collaborative. Kapwing allows modern creators to create and edit videos, GIFs, images, audio, and more.",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.kapwing.com",
+    "icon": "/icons/apps/kapwing.webp"
+  },
+  "kart-bros": {
+    "name": "Kart Bros!",
+    "description": "Kart Bros is a free kart racing game that's packed with wild antics! Whether you're hugging the turns, drifting around tracks or hurling powerups with friends, Kart Bros is an io racing game that delivers non-stop thrills in every race.",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "en",
+    "origin": "https://kartbros.io",
+    "icon": "/icons/apps/kart-bros.png"
+  },
+  "komoot": {
+    "name": "Komoot",
+    "description": "Turn your next ride, hike, or run into an adventure with komoot. Get inspired by tapping into shared community knowledge and recommendations, then bring your adventures to life with the easy route planner.",
+    "themeColor": "#4f6814",
+    "backgroundColor": "#f5f4e9",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.komoot.com",
+    "icon": "/icons/apps/komoot.png"
+  },
+  "krunker": {
+    "name": "Krunker FRVR",
+    "description": "Krunker is a fast-paced pixelated first-person shooter game.",
+    "themeColor": "#000000",
+    "backgroundColor": "#000000",
+    "display": "standalone",
+    "lang": "en-us",
+    "origin": "https://krunker.io",
+    "icon": "/icons/apps/krunker.png"
+  },
+  "linear": {
+    "name": "Linear",
+    "description": "Linear is the product development system for teams and agents. Bring customers, plans, code, and reviews together in one purpose-built system.",
+    "themeColor": "#000000",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://linear.app",
+    "icon": "/icons/apps/linear.png"
+  },
   "mastodon": {
     "name": "Mastodon.social",
     "description": "",
@@ -118,6 +408,46 @@
     "lang": "",
     "origin": "https://mastodon.social",
     "icon": "/icons/apps/mastodon.png"
+  },
+  "mermaid-live": {
+    "name": "Mermaid Live Editor",
+    "description": "FlowChart & Diagrams Editor.",
+    "themeColor": "#ff3670",
+    "backgroundColor": "#ff3670",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://mermaid.live",
+    "icon": "/icons/apps/mermaid-live.png"
+  },
+  "microsoft-todo": {
+    "name": "Microsoft To Do",
+    "description": "Microsoft To Do",
+    "themeColor": "#465efc",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://to-do.office.com",
+    "icon": "/icons/apps/microsoft-todo.png"
+  },
+  "microsoft-whiteboard": {
+    "name": "Microsoft Whiteboard",
+    "description": "",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#e5e5e5",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://whiteboard.cloud.microsoft",
+    "icon": "/icons/apps/microsoft-whiteboard.png"
+  },
+  "monkeytype": {
+    "name": "Monkeytype",
+    "description": "The most customizable typing test website with a minimal design and a ton of features. Test yourself in various modes, track your progress and improve your speed.",
+    "themeColor": "#323437",
+    "backgroundColor": "#323437",
+    "display": "standalone",
+    "lang": "en",
+    "origin": "https://monkeytype.com",
+    "icon": "/icons/apps/monkeytype.png"
   },
   "photopea": {
     "name": "Photopea",
@@ -139,6 +469,16 @@
     "origin": "https://www.pinterest.com",
     "icon": "/icons/apps/pinterest.png"
   },
+  "pitch": {
+    "name": "Pitch",
+    "description": "Next-generation presentation software",
+    "themeColor": "#f6f6f9",
+    "backgroundColor": "#f6f6f9",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://app.pitch.com",
+    "icon": "/icons/apps/pitch.png"
+  },
   "pixlr": {
     "name": "Pixlr",
     "description": "Creative tools to cover all your editing and design needs with a little touch of AI-power",
@@ -149,6 +489,26 @@
     "origin": "https://pixlr.com",
     "icon": "/icons/apps/pixlr.png"
   },
+  "pocket-casts": {
+    "name": "Pocket Casts",
+    "description": "Listen to your favorite podcasts online, in your browser. Discover the world's most powerful podcast player.",
+    "themeColor": "#f7f9fa",
+    "backgroundColor": "#f7f9fa",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://pocketcasts.com",
+    "icon": "/icons/apps/pocket-casts.png"
+  },
+  "poki": {
+    "name": "Poki",
+    "description": "Play free online games at Poki, the #1 website for instant web games. Explore exclusive titles, popular favorites, and new game releases every day - no download needed!",
+    "themeColor": "#009cff",
+    "backgroundColor": "#83ffe7",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://poki.com",
+    "icon": "/icons/apps/poki.png"
+  },
   "pwamp": {
     "name": "PWAmp music player",
     "description": "A skinable music player app to play your favorite mp3 files",
@@ -158,6 +518,56 @@
     "lang": "en-US",
     "origin": "https://microsoftedge.github.io",
     "icon": "/icons/apps/pwamp.png"
+  },
+  "replit": {
+    "name": "Replit",
+    "description": "Build production-ready apps with natural language in minutes",
+    "themeColor": "#1a1b1b",
+    "backgroundColor": "#1a1b1b",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://replit.com",
+    "icon": "/icons/apps/replit.png"
+  },
+  "roam": {
+    "name": "Roam Research",
+    "description": "A note taking tool for networked thought",
+    "themeColor": "#182026",
+    "backgroundColor": "#fff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://roamresearch.com",
+    "icon": "/icons/apps/roam.png"
+  },
+  "shell-shockers": {
+    "name": "Shell Shockers",
+    "description": "The egg shooter: online multiplayer battles with eggs.",
+    "themeColor": "#0b93bd",
+    "backgroundColor": "#0a5771",
+    "display": "fullscreen",
+    "lang": "",
+    "origin": "https://shellshock.io",
+    "icon": "/icons/apps/shell-shockers.png"
+  },
+  "simplenote": {
+    "name": "Simplenote",
+    "description": "Simplenote is an easy way to keep notes, lists, ideas, and more. Keep notes on the web, your mobile device, and your computer. Find notes quickly with instant searching and simple tags. Share a list, post some instructions, or publish your thoughts.",
+    "themeColor": "#4895d9",
+    "backgroundColor": "#4895d9",
+    "display": "standalone",
+    "lang": "en",
+    "origin": "https://app.simplenote.com",
+    "icon": "/icons/apps/simplenote.png"
+  },
+  "smash-karts": {
+    "name": "Smash Karts",
+    "description": "Smash Karts is a free io Multiplayer Kart Battle Arena game. Drive fast. Fire rockets. Make big explosions.",
+    "themeColor": "#2196f3",
+    "backgroundColor": "#2196f3",
+    "display": "fullscreen",
+    "lang": "",
+    "origin": "https://smashkarts.io",
+    "icon": "/icons/apps/smash-karts.png"
   },
   "soundcloud": {
     "name": "SoundCloud",
@@ -199,6 +609,16 @@
     "origin": "https://www.starbucks.com",
     "icon": "/icons/apps/starbucks.png"
   },
+  "sudoku-com": {
+    "name": "Play Free Sudoku online",
+    "description": "Play free Sudoku online from Easy to Expert level on Sudoku.com. Select a difficulty level of a web sudoku puzzle to challenge yourself and enjoy the game!",
+    "themeColor": "#74e5fb",
+    "backgroundColor": "#fff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://sudoku.com",
+    "icon": "/icons/apps/sudoku-com.png"
+  },
   "temperature-converter": {
     "name": "Temperature converter",
     "description": "A basic temperature converter application that can convert to and from Celsius, Kelvin, and Fahrenheit",
@@ -208,6 +628,16 @@
     "lang": "en-us",
     "origin": "https://microsoftedge.github.io",
     "icon": "/icons/apps/temperature-converter.png"
+  },
+  "tinkercad": {
+    "name": "Tinkercad",
+    "description": "Tinkercad is a free, easy-to-use app for 3D design, electronics, and coding.",
+    "themeColor": "",
+    "backgroundColor": "#74bde6",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://www.tinkercad.com",
+    "icon": "/icons/apps/tinkercad.png"
   },
   "tldraw": {
     "name": "tldraw",
@@ -238,6 +668,46 @@
     "lang": "",
     "origin": "https://weather.com",
     "icon": "/icons/apps/weather-channel.png"
+  },
+  "weather-underground": {
+    "name": "Weather Underground",
+    "description": "Weather Underground provides local & long-range weather forecasts, weather reports, maps & tropical weather conditions for locations worldwide",
+    "themeColor": "#1976d2",
+    "backgroundColor": "#fafafa",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.wunderground.com",
+    "icon": "/icons/apps/weather-underground.png"
+  },
+  "whatsapp-web": {
+    "name": "WhatsApp Web",
+    "description": "Log in to WhatsApp Web for simple, reliable and private messaging on your desktop. Send and receive messages and files with ease, all for free.",
+    "themeColor": "#f7f5f3",
+    "backgroundColor": "#f7f5f3",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://web.whatsapp.com",
+    "icon": "/icons/apps/whatsapp-web.webp"
+  },
+  "windy": {
+    "name": "Windy.com",
+    "description": "Professional weather forecast service",
+    "themeColor": "#4d4d4d",
+    "backgroundColor": "#4d4d4d",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://www.windy.com",
+    "icon": "/icons/apps/windy.png"
+  },
+  "worldle": {
+    "name": "Worldle",
+    "description": "Worldle is a daily geography puzzle game where you guess the mystery country or territory based on its silhouette",
+    "themeColor": "#000000",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://worldle.teuteuf.fr",
+    "icon": "/icons/apps/worldle.png"
   },
   "x": {
     "name": "X",

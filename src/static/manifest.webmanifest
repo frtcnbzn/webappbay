@@ -3,10 +3,11 @@
   "name": "WebAppBay",
   "short_name": "WebAppBay",
   "description": "A curated catalog of web apps you can install in one click.",
+  "lang": "en",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f7f7fb",
+  "background_color": "#f6f7fb",
   "theme_color": "#4f46e5",
   "categories": ["utilities", "productivity"],
   "icons": [

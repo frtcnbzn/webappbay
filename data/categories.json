@@ -1,0 +1,11 @@
+[
+  { "id": "design", "hue": 265, "schema": "DesignApplication" },
+  { "id": "productivity", "hue": 215, "schema": "BusinessApplication" },
+  { "id": "developer", "hue": 160, "schema": "DeveloperApplication" },
+  { "id": "social", "hue": 335, "schema": "SocialNetworkingApplication" },
+  { "id": "media", "hue": 25, "schema": "MultimediaApplication" },
+  { "id": "games", "hue": 130, "schema": "GameApplication" },
+  { "id": "utilities", "hue": 190, "schema": "UtilitiesApplication" },
+  { "id": "lifestyle", "hue": 45, "schema": "LifestyleApplication" },
+  { "id": "education", "hue": 295, "schema": "EducationalApplication" }
+]

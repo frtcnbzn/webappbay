@@ -14,9 +14,10 @@
 //     URL, fragment removed, query kept)
 import { readFile, writeFile } from "node:fs/promises";
 
-const FILE = new URL("../public/data/apps.json", import.meta.url);
+const FILE = new URL("../data/apps.json", import.meta.url);
 const fix = process.argv.includes("--fix");
 const apps = JSON.parse(await readFile(FILE, "utf8"));
+const categories = new Set(JSON.parse(await readFile(new URL("../data/categories.json", import.meta.url), "utf8")).map((c) => c.id));
 
 let failed = 0;
 let changed = false;
@@ -28,9 +29,11 @@ function fail(app, msg) {
 }
 
 for (const app of apps) {
-  for (const k of ["id", "name", "description", "category", "url", "manifest"]) {
+  for (const k of ["id", "category", "url", "manifest"]) {
     if (typeof app[k] !== "string" || !app[k]) fail(app, `missing field "${k}"`);
   }
+  if (typeof app.desc?.en !== "string" || !app.desc.en) fail(app, "missing desc.en");
+  if (!categories.has(app.category)) fail(app, `unknown category "${app.category}"`);
   if (seen.has(app.id)) fail(app, "duplicate id");
   seen.add(app.id);
 

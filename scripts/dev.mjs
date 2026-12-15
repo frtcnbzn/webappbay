@@ -1,11 +1,15 @@
 // Tiny static server for local testing. http://localhost is a secure context,
 // so navigator.install() is available. Run: node scripts/dev.mjs [port]
 import { createServer } from "node:http";
+import { spawnSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import { extname, join, normalize, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const root = fileURLToPath(new URL("../public/", import.meta.url));
+const build = () => spawnSync(process.execPath, [fileURLToPath(new URL("./build.mjs", import.meta.url))], { stdio: "inherit" });
+build();
+const root = fileURLToPath(new URL("../dist/", import.meta.url));
+// Rebuild on every page request so edits to data/, src/ show up on refresh.
 const port = Number(process.argv[2]) || 8080;
 const types = {
   ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
@@ -16,6 +20,7 @@ const blocked = [];
 
 createServer(async (req, res) => {
   try {
+    if (req.headers.accept?.includes("text/html")) build();
     let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
     if (p.endsWith("/")) p += "index.html";
     const file = normalize(join(root, p));

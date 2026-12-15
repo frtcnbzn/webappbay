@@ -1,0 +1,284 @@
+[
+  {
+    "id": "excalidraw",
+    "category": "design",
+    "url": "https://excalidraw.com/",
+    "manifest": "https://excalidraw.com/manifest.webmanifest",
+    "desc": {
+      "en": "Virtual whiteboard for sketching hand-drawn style diagrams.",
+      "tr": "El çizimi tarzında diyagramlar çizmek için sanal beyaz tahta."
+    }
+  },
+  {
+    "id": "photopea",
+    "category": "design",
+    "url": "https://www.photopea.com/",
+    "manifest": "https://www.photopea.com/manifest.json",
+    "desc": {
+      "en": "Advanced image editor that opens PSD, XCF, Sketch and more, right in the browser.",
+      "tr": "PSD, XCF, Sketch ve daha fazlasını açan, tarayıcı içinde çalışan gelişmiş görsel düzenleyici."
+    },
+    "manifestId": "https://www.photopea.com/"
+  },
+  {
+    "id": "tldraw",
+    "category": "design",
+    "url": "https://www.tldraw.com/",
+    "manifest": "https://www.tldraw.com/manifest.webmanifest",
+    "desc": {
+      "en": "Infinite canvas for drawing, diagramming and brainstorming, with real-time collaboration.",
+      "tr": "Çizim, diyagram ve beyin fırtınası için sonsuz tuval; gerçek zamanlı ortak çalışma."
+    },
+    "manifestId": "https://www.tldraw.com/"
+  },
+  {
+    "id": "pixlr",
+    "category": "design",
+    "url": "https://pixlr.com/",
+    "manifest": "https://pixlr.com/site.webmanifest",
+    "desc": {
+      "en": "Online photo editor with layers, filters and effects.",
+      "tr": "Katmanlar, filtreler ve efektler sunan çevrimiçi fotoğraf düzenleyici."
+    },
+    "manifestId": "https://pixlr.com/"
+  },
+  {
+    "id": "drawio",
+    "category": "productivity",
+    "url": "https://app.diagrams.net/",
+    "manifest": "https://app.diagrams.net/images/manifest.json",
+    "desc": {
+      "en": "Free diagram editor for flowcharts, UML, network and org charts.",
+      "tr": "Akış şemaları, UML, ağ ve organizasyon şemaları için ücretsiz diyagram editörü."
+    },
+    "manifestId": "https://app.diagrams.net/index.html"
+  },
+  {
+    "id": "todoist",
+    "category": "productivity",
+    "url": "https://app.todoist.com/",
+    "manifest": "https://app.todoist.com/manifest.json",
+    "desc": {
+      "en": "To-do list and task manager for personal and team projects.",
+      "tr": "Kişisel ve ekip projeleri için yapılacaklar listesi ve görev yöneticisi."
+    }
+  },
+  {
+    "id": "standard-notes",
+    "category": "productivity",
+    "url": "https://app.standardnotes.com/",
+    "manifest": "https://app.standardnotes.com/manifest.webmanifest",
+    "desc": {
+      "en": "Private, encrypted notes that sync across your devices.",
+      "tr": "Cihazlarınız arasında eşitlenen, gizli ve şifreli notlar."
+    },
+    "manifestId": "https://app.standardnotes.com/"
+  },
+  {
+    "id": "affine",
+    "category": "productivity",
+    "name": "AFFiNE",
+    "url": "https://app.affine.pro/",
+    "manifest": "https://app.affine.pro/manifest.json",
+    "desc": {
+      "en": "A workspace that combines docs, whiteboards and databases.",
+      "tr": "Belgeleri, beyaz tahtaları ve veritabanlarını bir araya getiren çalışma alanı."
+    },
+    "manifestId": "https://app.affine.pro/?source=pwa"
+  },
+  {
+    "id": "hoppscotch",
+    "category": "developer",
+    "url": "https://hoppscotch.io/",
+    "manifest": "https://hoppscotch.io/manifest.webmanifest",
+    "desc": {
+      "en": "Open-source API client for testing REST, GraphQL and WebSocket requests.",
+      "tr": "REST, GraphQL ve WebSocket isteklerini test etmek için açık kaynaklı API istemcisi."
+    }
+  },
+  {
+    "id": "json-crack",
+    "category": "developer",
+    "url": "https://jsoncrack.com/",
+    "manifest": "https://jsoncrack.com/manifest.json",
+    "desc": {
+      "en": "Visualize JSON as interactive graphs, then format and validate it.",
+      "tr": "JSON verisini etkileşimli grafiklere dönüştürür; biçimlendirme ve doğrulama sunar."
+    },
+    "manifestId": "https://jsoncrack.com/editor"
+  },
+  {
+    "id": "mastodon",
+    "category": "social",
+    "name": "Mastodon",
+    "url": "https://mastodon.social/",
+    "manifest": "https://mastodon.social/manifest",
+    "desc": {
+      "en": "Decentralised social network, on the mastodon.social server.",
+      "tr": "mastodon.social sunucusunda merkeziyetsiz sosyal ağ."
+    }
+  },
+  {
+    "id": "x",
+    "category": "social",
+    "url": "https://x.com/",
+    "manifest": "https://x.com/manifest.json",
+    "desc": {
+      "en": "Social network for real-time conversations and news.",
+      "tr": "Anlık sohbetler ve haberler için sosyal ağ."
+    },
+    "manifestId": "https://x.com/?utm_source=homescreen&utm_medium=shortcut"
+  },
+  {
+    "id": "instagram",
+    "category": "social",
+    "url": "https://www.instagram.com/",
+    "manifest": "https://www.instagram.com/data/manifest.json",
+    "desc": {
+      "en": "Share photos, videos and stories with friends and followers.",
+      "tr": "Arkadaşlarınız ve takipçilerinizle fotoğraf, video ve hikâye paylaşın."
+    },
+    "manifestId": "https://www.instagram.com/?utm_source=pwa_homescreen&__pwa=1"
+  },
+  {
+    "id": "element",
+    "category": "social",
+    "url": "https://app.element.io/",
+    "manifest": "https://app.element.io/manifest.json",
+    "desc": {
+      "en": "Secure, decentralised chat and collaboration built on the Matrix protocol.",
+      "tr": "Matrix protokolü üzerine kurulu güvenli, merkeziyetsiz sohbet ve iş birliği."
+    },
+    "manifestId": "https://app.element.io/index.html"
+  },
+  {
+    "id": "pinterest",
+    "category": "social",
+    "url": "https://www.pinterest.com/",
+    "manifest": "https://www.pinterest.com/manifest.json",
+    "desc": {
+      "en": "Discover and save ideas for recipes, home, style and more.",
+      "tr": "Tarif, ev, stil ve daha fazlası için fikirleri keşfedin ve kaydedin."
+    },
+    "manifestId": "https://www.pinterest.com/?utm_source=homescreen_icon"
+  },
+  {
+    "id": "youtube",
+    "category": "media",
+    "url": "https://www.youtube.com/",
+    "manifest": "https://www.youtube.com/manifest.webmanifest",
+    "desc": {
+      "en": "Watch and share videos from creators around the world.",
+      "tr": "Dünyanın dört bir yanındaki içerik üreticilerinin videolarını izleyin ve paylaşın."
+    },
+    "manifestId": "https://www.youtube.com/?feature=ytca"
+  },
+  {
+    "id": "soundcloud",
+    "category": "media",
+    "url": "https://soundcloud.com/",
+    "manifest": "https://soundcloud.com/webmanifest.json",
+    "desc": {
+      "en": "Stream and share music from artists and creators worldwide.",
+      "tr": "Dünya genelindeki sanatçıların müziklerini dinleyin ve paylaşın."
+    },
+    "manifestId": "https://soundcloud.com/discover"
+  },
+  {
+    "id": "apple-music",
+    "category": "media",
+    "url": "https://music.apple.com/",
+    "manifest": "https://music.apple.com/manifest.json",
+    "desc": {
+      "en": "Stream songs, playlists and radio from Apple.",
+      "tr": "Apple'dan şarkıları, çalma listelerini ve radyoyu dinleyin."
+    },
+    "manifestId": "https://music.apple.com/"
+  },
+  {
+    "id": "pwamp",
+    "category": "media",
+    "url": "https://microsoftedge.github.io/Demos/pwamp/",
+    "manifest": "https://microsoftedge.github.io/Demos/pwamp/manifest.json",
+    "desc": {
+      "en": "A skinnable music player for your local MP3 files.",
+      "tr": "Yerel MP3 dosyalarınız için görünümü değiştirilebilir müzik çalar."
+    }
+  },
+  {
+    "id": "2048",
+    "category": "games",
+    "url": "https://play2048.co/",
+    "manifest": "https://play2048.co/manifest.json",
+    "desc": {
+      "en": "Slide and merge numbered tiles to reach 2048.",
+      "tr": "Numaralı karoları kaydırıp birleştirerek 2048'e ulaşın."
+    }
+  },
+  {
+    "id": "squoosh",
+    "category": "utilities",
+    "url": "https://squoosh.app/",
+    "manifest": "https://squoosh.app/manifest.json",
+    "desc": {
+      "en": "Compress and compare images with different codecs, right in your browser.",
+      "tr": "Görselleri farklı codec'lerle sıkıştırın ve karşılaştırın, hepsi tarayıcınızda."
+    },
+    "manifestId": "https://squoosh.app/?utm_medium=PWA&utm_source=launcher"
+  },
+  {
+    "id": "weather-channel",
+    "category": "utilities",
+    "url": "https://weather.com/",
+    "manifest": "https://weather.com/manifest.webmanifest",
+    "desc": {
+      "en": "Local weather forecasts, radar and alerts.",
+      "tr": "Yerel hava durumu tahminleri, radar ve uyarılar."
+    },
+    "manifestId": "https://weather.com/?from=launch:homescreen"
+  },
+  {
+    "id": "temperature-converter",
+    "category": "utilities",
+    "url": "https://microsoftedge.github.io/Demos/temperature-converter/",
+    "manifest": "https://microsoftedge.github.io/Demos/temperature-converter/manifest.json",
+    "desc": {
+      "en": "A basic converter between common temperature scales.",
+      "tr": "Yaygın sıcaklık ölçekleri arasında basit bir dönüştürücü."
+    },
+    "manifestId": "https://microsoftedge.github.io/Demos/temperature-converter/"
+  },
+  {
+    "id": "starbucks",
+    "category": "lifestyle",
+    "url": "https://www.starbucks.com/",
+    "manifest": "https://www.starbucks.com/manifest.json",
+    "desc": {
+      "en": "Browse the menu, earn rewards and find stores.",
+      "tr": "Menüye göz atın, ödül kazanın ve mağazaları bulun."
+    },
+    "manifestId": "https://www.starbucks.com/"
+  },
+  {
+    "id": "airbnb",
+    "category": "lifestyle",
+    "url": "https://www.airbnb.com/",
+    "manifest": "https://www.airbnb.com/manifest.json",
+    "desc": {
+      "en": "Find stays and experiences around the world.",
+      "tr": "Dünyanın her yerinde konaklama ve deneyimler bulun."
+    },
+    "manifestId": "https://www.airbnb.com/?utm_source=homescreen"
+  },
+  {
+    "id": "duolingo",
+    "category": "education",
+    "url": "https://www.duolingo.com/",
+    "manifest": "https://www.duolingo.com/manifest.json",
+    "desc": {
+      "en": "Learn languages with short, game-like lessons.",
+      "tr": "Kısa, oyun tadında derslerle dil öğrenin."
+    },
+    "manifestId": "https://www.duolingo.com/?utm_source=pwa_launch"
+  }
+]

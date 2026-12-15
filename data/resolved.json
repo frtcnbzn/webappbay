@@ -1,0 +1,262 @@
+{
+  "2048": {
+    "name": "2048",
+    "description": "Merge the tiles to get 2048!",
+    "themeColor": "#faf8f0",
+    "backgroundColor": "#f1c221",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://play2048.co",
+    "icon": "/icons/apps/2048.png"
+  },
+  "affine": {
+    "name": "AFFiNE: There can be more than Notion and Miro.",
+    "description": "AFFiNE is a workspace with fully merged docs, whiteboards and databases. Get more things done, your creativity isn’t monotone.",
+    "themeColor": "",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://app.affine.pro",
+    "icon": "/icons/apps/affine.png"
+  },
+  "airbnb": {
+    "name": "Airbnb",
+    "description": "Vacation Rentals, Homes, Experiences & Places - Airbnb",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "browser",
+    "lang": "en",
+    "origin": "https://www.airbnb.com",
+    "icon": "/icons/apps/airbnb.png"
+  },
+  "apple-music": {
+    "name": "Apple Music",
+    "description": "Listen to millions of songs, watch music videos, and experience live performances all on Apple Music. Play on web, in app, or on Android with your subscription.",
+    "themeColor": "",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://music.apple.com",
+    "icon": "/icons/apps/apple-music.png"
+  },
+  "drawio": {
+    "name": "draw.io",
+    "description": "draw.io is a free diagram editor",
+    "themeColor": "#df6c0c",
+    "backgroundColor": "#df6c0c",
+    "display": "fullscreen",
+    "lang": "",
+    "origin": "https://app.diagrams.net",
+    "icon": "/icons/apps/drawio.png"
+  },
+  "duolingo": {
+    "name": "Duolingo",
+    "description": "Duolingo is the world",
+    "themeColor": "",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.duolingo.com",
+    "icon": "/icons/apps/duolingo.png"
+  },
+  "element": {
+    "name": "Element",
+    "description": "",
+    "themeColor": "#76cfa6",
+    "backgroundColor": "",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://app.element.io",
+    "icon": "/icons/apps/element.png"
+  },
+  "excalidraw": {
+    "name": "Excalidraw",
+    "description": "Excalidraw is a whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them.",
+    "themeColor": "#121212",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "en",
+    "origin": "https://excalidraw.com",
+    "icon": "/icons/apps/excalidraw.png"
+  },
+  "hoppscotch": {
+    "name": "Hoppscotch",
+    "description": "Open source API development ecosystem",
+    "themeColor": "#181818",
+    "backgroundColor": "#181818",
+    "display": "standalone",
+    "lang": "en",
+    "origin": "https://hoppscotch.io",
+    "icon": "/icons/apps/hoppscotch.png"
+  },
+  "instagram": {
+    "name": "Instagram",
+    "description": "Instagram is a simple way to capture and share the world's moments.",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.instagram.com",
+    "icon": "/icons/apps/instagram.webp"
+  },
+  "json-crack": {
+    "name": "JSON Crack",
+    "description": "JSON Crack Editor is a tool for visualizing into graphs, analyzing, editing, formatting, querying, transforming and validating JSON, CSV, YAML, XML, and more.",
+    "themeColor": "#36393e",
+    "backgroundColor": "#36393e",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://jsoncrack.com",
+    "icon": "/icons/apps/json-crack.png"
+  },
+  "mastodon": {
+    "name": "Mastodon.social",
+    "description": "",
+    "themeColor": "",
+    "backgroundColor": "",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://mastodon.social",
+    "icon": "/icons/apps/mastodon.png"
+  },
+  "photopea": {
+    "name": "Photopea",
+    "description": "Photopea Online Photo Editor lets you edit photos, apply effects, filters, add text, crop or resize pictures. Do Online Photo Editing in your browser for free!",
+    "themeColor": "#474747",
+    "backgroundColor": "#0f171d",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://www.photopea.com",
+    "icon": "/icons/apps/photopea.png"
+  },
+  "pinterest": {
+    "name": "Pinterest",
+    "description": "",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#fff",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://www.pinterest.com",
+    "icon": "/icons/apps/pinterest.png"
+  },
+  "pixlr": {
+    "name": "Pixlr",
+    "description": "Creative tools to cover all your editing and design needs with a little touch of AI-power",
+    "themeColor": "#292c31",
+    "backgroundColor": "#050606",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://pixlr.com",
+    "icon": "/icons/apps/pixlr.png"
+  },
+  "pwamp": {
+    "name": "PWAmp music player",
+    "description": "A skinable music player app to play your favorite mp3 files",
+    "themeColor": "#181c25",
+    "backgroundColor": "#181c25",
+    "display": "standalone",
+    "lang": "en-US",
+    "origin": "https://microsoftedge.github.io",
+    "icon": "/icons/apps/pwamp.png"
+  },
+  "soundcloud": {
+    "name": "SoundCloud",
+    "description": "SoundCloud - Play Music, Audio & New Songs",
+    "themeColor": "#ff5500",
+    "backgroundColor": "#ff5500",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://soundcloud.com",
+    "icon": "/icons/apps/soundcloud.png"
+  },
+  "squoosh": {
+    "name": "Squoosh",
+    "description": "Compress and compare images with different codecs, right in your browser.",
+    "themeColor": "#ff3385",
+    "backgroundColor": "#fff",
+    "display": "standalone",
+    "lang": "en",
+    "origin": "https://squoosh.app",
+    "icon": "/icons/apps/squoosh.png"
+  },
+  "standard-notes": {
+    "name": "Standard Notes",
+    "description": "A Simple And Private Notes App",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://app.standardnotes.com",
+    "icon": "/icons/apps/standard-notes.png"
+  },
+  "starbucks": {
+    "name": "Starbucks",
+    "description": "Explore our menu of handcrafted drinks, order ahead, sign up for Starbucks® Rewards, manage your gift card and more.",
+    "themeColor": "#00a862",
+    "backgroundColor": "#ffffff",
+    "display": "",
+    "lang": "",
+    "origin": "https://www.starbucks.com",
+    "icon": "/icons/apps/starbucks.png"
+  },
+  "temperature-converter": {
+    "name": "Temperature converter",
+    "description": "A basic temperature converter application that can convert to and from Celsius, Kelvin, and Fahrenheit",
+    "themeColor": "#2f3d58",
+    "backgroundColor": "#2f3d58",
+    "display": "standalone",
+    "lang": "en-us",
+    "origin": "https://microsoftedge.github.io",
+    "icon": "/icons/apps/temperature-converter.png"
+  },
+  "tldraw": {
+    "name": "tldraw",
+    "description": "a very good free whiteboard",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "en",
+    "origin": "https://www.tldraw.com",
+    "icon": "/icons/apps/tldraw.png"
+  },
+  "todoist": {
+    "name": "Todoist",
+    "description": "Trusted by 50+ million people and teams, the Todoist app is the world",
+    "themeColor": "#c24f3d",
+    "backgroundColor": "#eeeeee",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://app.todoist.com",
+    "icon": "/icons/apps/todoist.png"
+  },
+  "weather-channel": {
+    "name": "The Weather Channel",
+    "description": "The Weather Channel ve Weather.com'dan bugünün ve bu gecenin Peyami Safa, Mamak, Ankara hava tahmini, hava koşulları ve Dopler radarı",
+    "themeColor": "#003399",
+    "backgroundColor": "#2962a9",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://weather.com",
+    "icon": "/icons/apps/weather-channel.png"
+  },
+  "x": {
+    "name": "X",
+    "description": "Get breaking news, politics, trending music, world events, sports scores, and the latest global news stories as they unfold - all with less data.",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "display": "standalone",
+    "lang": "",
+    "origin": "https://x.com",
+    "icon": "/icons/apps/x.png"
+  },
+  "youtube": {
+    "name": "YouTube",
+    "description": "Sevdiğiniz videoların ve müziklerin keyfini çıkarın, orijinal içerik yükleyin ve tümünü YouTube'da arkadaşlarınızla, ailenizle ve dünyayla paylaşın.",
+    "themeColor": "#ff0033",
+    "backgroundColor": "#ffffff",
+    "display": "minimal-ui",
+    "lang": "",
+    "origin": "https://www.youtube.com",
+    "icon": "/icons/apps/youtube.png"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "webappbay",
+  "private": true,
+  "type": "module",
+  "description": "A curated catalog of web apps installable with the Web Install API.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "sync": "node scripts/sync.mjs",
+    "validate": "node scripts/validate.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "dev": "node scripts/dev.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

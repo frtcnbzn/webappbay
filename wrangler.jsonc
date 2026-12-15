@@ -4,7 +4,10 @@
   // Only webappbay.com should serve the site: a second origin would install as a separate app.
   "workers_dev": false,
   "preview_urls": false,
+  // `node scripts/build.mjs` generates dist/ from data/ + src/ (also set as the Build command in Cloudflare).
+  "build": { "command": "node scripts/build.mjs" },
   "assets": {
-    "directory": "./public"
+    "directory": "./dist",
+    "not_found_handling": "404-page"
   }
 }

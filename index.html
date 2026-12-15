@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebAppBay — install web apps in one click</title>
+  <meta name="description" content="A curated catalog of web apps you can install straight from the browser, powered by the Web Install API.">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/">WebApp<span>Bay</span></a>
+    <button id="install-self" class="btn ghost" type="button" hidden>Install WebAppBay</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Install web apps in one click.</h1>
+      <p>A hand-picked shelf of apps that run in the browser and install like native ones: own window, taskbar icon, no app store account.</p>
+      <label class="search">
+        <span class="sr-only">Search apps</span>
+        <input id="q" type="search" placeholder="Search apps…" autocomplete="off">
+      </label>
+      <div id="cats" class="cats" role="group" aria-label="Categories"></div>
+    </section>
+
+    <p id="support-note" class="note" role="status" hidden></p>
+
+    <section aria-labelledby="apps-h">
+      <h2 id="apps-h" class="sr-only">Apps</h2>
+      <p id="count" class="count" role="status"></p>
+      <ul id="grid" class="grid"></ul>
+    </section>
+
+    <section class="how">
+      <h2>How it works</h2>
+      <p>Each card's button calls <code>navigator.install()</code> with that app's manifest URL. Your browser shows its own confirmation dialog with the app's name and origin, so nothing is ever installed silently. Every listed app is checked automatically against the Web Install API's manifest rules.</p>
+      <p>Requires Chrome or Edge 158 or later. Other browsers can still open each app in a tab.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© WebAppBay</span>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

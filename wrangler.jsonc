@@ -1,6 +1,9 @@
 {
   "name": "webappbay",
   "compatibility_date": "2026-12-15",
+  // Only webappbay.com should serve the site: a second origin would install as a separate app.
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./public"
   }

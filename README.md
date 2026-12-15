@@ -13,12 +13,12 @@ node scripts/make-icons.mjs # regenerate icons/
 
 ## Adding an app
 
-Add an entry to `data/apps.json`, then run `node scripts/validate.mjs --fix`.
+Add an entry to `public/data/apps.json`, then run `node scripts/validate.mjs --fix`.
 The manifest must be served over HTTPS with a JSON content type, with no
 redirects, and its `start_url` must share the manifest's origin. If the manifest
 has no `id`, the validator fills in `manifestId` for you.
 
 ## Deploy
 
-Cloudflare Pages, connected to this repo: framework preset "None", build command
-empty, output directory `/`.
+Cloudflare Workers static assets, connected to this repo. Only `public/` is
+served (see `wrangler.jsonc`); deploy command is `npx wrangler deploy`.

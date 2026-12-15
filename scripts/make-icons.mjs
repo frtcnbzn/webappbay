@@ -63,8 +63,8 @@ function png(size) {
   ]);
 }
 
-await mkdir(new URL("../icons/", import.meta.url), { recursive: true });
+await mkdir(new URL("../public/icons/", import.meta.url), { recursive: true });
 for (const s of [192, 512]) {
-  await writeFile(new URL(`../icons/icon-${s}.png`, import.meta.url), png(s));
+  await writeFile(new URL(`../public/icons/icon-${s}.png`, import.meta.url), png(s));
   console.log(`icons/icon-${s}.png`);
 }

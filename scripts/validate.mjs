@@ -14,7 +14,7 @@
 //     URL, fragment removed, query kept)
 import { readFile, writeFile } from "node:fs/promises";
 
-const FILE = new URL("../data/apps.json", import.meta.url);
+const FILE = new URL("../public/data/apps.json", import.meta.url);
 const fix = process.argv.includes("--fix");
 const apps = JSON.parse(await readFile(FILE, "utf8"));
 

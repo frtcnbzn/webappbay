@@ -1,0 +1,27 @@
+name: Removal request (owners)
+description: You own an app or logo listed here and want it changed or removed.
+title: "Removal request: "
+labels: ["takedown"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App or entry
+      description: Name or URL of the listing on webappbay.com
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What should happen?
+      options:
+        - Remove the whole entry
+        - Remove only the logo
+        - Correct the name or description
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: How can we confirm you represent the owner (e.g. an address on the app's domain)?

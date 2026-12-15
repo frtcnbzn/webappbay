@@ -177,7 +177,7 @@ ${SPRITE}
 ${body}
 </main>
 <footer class="site"><div class="wrap"><p>${esc(t.footer_note)}</p>
-<p class="foot-links">© ${new Date().getUTCFullYear()} WebAppBay · <a href="https://github.com/frtcnbzn/webappbay" rel="noopener">GitHub</a></p></div></footer>
+<p class="foot-links">© ${new Date().getUTCFullYear()} WebAppBay · <a href="https://github.com/frtcnbzn/webappbay" rel="noopener">GitHub</a> · <a href="https://github.com/frtcnbzn/webappbay/issues/new?template=takedown.yml" rel="noopener">Owners: removal requests</a></p></div></footer>
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <script type="application/json" id="cfg">${JSON.stringify(cfg).replace(/</g, "\\u003c")}</script>
 </body>

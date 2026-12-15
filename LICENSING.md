@@ -16,5 +16,6 @@ directory. WebAppBay is independent and not affiliated with, or endorsed by, any
 The MIT and CC BY grants above give you no rights in those marks or images; follow each
 owner's own terms if you reuse them.
 
-If you are an owner and want your app's entry or logo removed, open an issue and it will be
-taken down promptly.
+**Contact for owners:** to have an entry or logo removed or corrected,
+[open a removal request](https://github.com/frtcnbzn/webappbay/issues/new?template=takedown.yml).
+Requests are handled promptly: the logo or entry is taken down first and discussed afterwards if needed.
